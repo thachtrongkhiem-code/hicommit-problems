@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main() 
+int main() {
   long long k, tiendien = 0;
   scanf("%d", &k);
 
