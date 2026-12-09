@@ -3,8 +3,8 @@
 int main() {
   
   float w, h, bmi;
-  scanf ("%f %f, &w, &h ");
-  bmi = w/(h/100)^2;
+  scanf ("%f %f", &w, &h);
+  bmi = w/((h/100.0)*(h/100.0));
   if (bmi < 18.5) printf ("undegweight");
   if (bmi <= 18.5 && < 25) printf ("normar");
   if (bmi <= 25 && < 30) printf ("overwe");
