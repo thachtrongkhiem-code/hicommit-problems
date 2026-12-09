@@ -46,7 +46,7 @@ int main() {
   }
    if (k > 0){
     tiendien += k*2927;
-    k = 0;
+    k = 0;}
      printf ("%d", tiendien);
 
 
