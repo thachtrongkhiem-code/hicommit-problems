@@ -25,7 +25,7 @@ int main() {
     k -= 100;
   }
   else {
-    tiendien += 100*2014;
+    tiendien += k*2014;
     k = 0;
   }
   if (k >= 100){
