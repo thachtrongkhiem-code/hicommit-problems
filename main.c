@@ -1,11 +1,13 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
-
+#inclide <mat.h>
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  
+  float w, h, bmi;
+  scanf ("%f %f, &w, &h ");
+  bmi = w/(h/100)^2;
+  if (bmi < 18.5) printf ("undegweight");
+  if (bmi <= 18.5 && < 25) printf ("normar");
+  if (bmi <= 25 && < 30) printf ("overwe");
+  if (bmi <= 30) printf ("obese");
+  return 0;
 }
