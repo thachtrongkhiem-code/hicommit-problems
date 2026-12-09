@@ -1,11 +1,13 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  double d, tien =0;
+  scanf ("%lf", &d);
+  if (d <= 1){
+    tien = d*15000;
+  }
+  if (d > 1 && d <= 5){
+    1 * 15000 + 9(d -1) * 13000
+  }
+  return 0;
 }
