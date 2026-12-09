@@ -44,14 +44,11 @@ int main() {
     tiendien += k*2834;
     k = 0;  
   }
-   if (k >= 100){
-    tiendien += 100*2927;
-    k -= 100;
-  }
-  else {
+   if (k > 0){
     tiendien += k*2927;
-    k = 0;  
-  }
+    k = 0;
+     printf ("%d", tiendien);
+
 
   return 0;
 }
