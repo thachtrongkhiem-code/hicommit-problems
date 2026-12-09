@@ -1,5 +1,5 @@
 #include <stdio.h>
-#inclide <mat.h>
+#include <math.h>
 int main() {
   
   float w, h, bmi;
