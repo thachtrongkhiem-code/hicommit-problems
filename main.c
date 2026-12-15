@@ -16,17 +16,17 @@ int main() {
     max_day = 30;
   }
     else if (m == 2){
-      if (y % 400 == 0) || (y % 4 == 0  && y % 100 != 0){
+      if (y % 400 == 0 || y % 4 == 0  && y % 100 != 0){
     max_day = 29;
   }    
     }      else {
         max_day = 28;
   }
   if (d >= 1 && d <=  max_day){
-    printf("VALID")
+    printf("VALID");
      return 0;
   }
-} else {
-    printf("INVALID");
+ else {
+    printf("INVALID");}
   return 0;
   }
