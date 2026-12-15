@@ -20,7 +20,7 @@ int main() {
     printf("PASS\n");
   }
   else {
-    printf ("FAIL\n")
+    printf ("FAIL\n");
   }
    
     
