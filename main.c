@@ -19,7 +19,7 @@ int main() {
       if (y % 400 == 0) || (y % 4 == 0  && y % 100 != 0){
     max_day = 29;
   }    
-        else {
+    }      else {
         max_day = 28;
   }
   if (d >=1 && d <=  max_day){
@@ -29,4 +29,4 @@ int main() {
   else {
     printf("INVALID");
   return 0;
-}
+  }
