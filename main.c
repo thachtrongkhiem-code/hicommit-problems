@@ -1,10 +1,13 @@
 #include <stdio.h>
 
 int main() {
+  int d, m, y;
+  int max_day;
   scanf ("%d %d %d", &d, &m, &y);
     
   if (d < 1 || m < 1 || m > 12 || y < 1){
     printf ("INVALID");
+     return 0;
   }
   if (m == 1 || m == 3 || m == 5 || m == 7 || m == 8 || m == 10 || m == 12){
     max_day = 31;
@@ -19,9 +22,11 @@ int main() {
         else {
         max_day = 28;
   }
-  if (d < max_day){
+  if (d >=1 && d <=  max_day){
     printf("VALID")
+     return 0;
   }
-  else printf("INVALID");
+  else {
+    printf("INVALID");
   return 0;
 }
