@@ -3,9 +3,9 @@
 int main() {
   int d, m, y;
   int max_day;
-  scanf ("%d %d %d", &d, &m, &y);
+  scanf("%d %d %d", &d, &m, &y);
     
-  if (d < 1 || m < 1 || m > 12 || y < 1){
+  if (d < 1 || m < 1 || m > 12 ){
     printf ("INVALID");
      return 0;
   }
@@ -22,11 +22,11 @@ int main() {
     }      else {
         max_day = 28;
   }
-  if (d >=1 && d <=  max_day){
+  if (d >= 1 && d <=  max_day){
     printf("VALID")
      return 0;
   }
-  else {
+} else {
     printf("INVALID");
   return 0;
   }
