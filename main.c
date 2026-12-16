@@ -9,6 +9,6 @@ int main() {
     n /= 10;
     
   }
-  printf ("%d", s)
+  printf ("%d", s);
   return 0;
 }
